@@ -1,0 +1,22 @@
+services:
+ nifi:
+   image: apache/nifi:1.21.0
+   container_name: nifi
+   user: "root"
+   ports:
+     - "8880:8880"
+   dns:
+     - 8.8.8.8
+     - 1.1.1.1
+   networks:
+     - confluent
+   environment:
+     NIFI_WEB_HTTP_PORT: 8880
+     nifi.web.http.host: 0.0.0.0
+   volumes:
+     - ./nifi_ssl:/opt/nifi/nifi-current/ssl
+
+volumes:
+ nifi_ssl:
+networks:
+ confluent:

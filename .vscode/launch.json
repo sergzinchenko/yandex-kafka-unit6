@@ -1,0 +1,45 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "SSLProducerAppDemo",
+            "request": "launch",
+            "mainClass": "ru.zsv.kafka.unit6.SSLProducerAppDemo",
+            "projectName": "Unit-6_5fa133dc",
+            "args": [
+                "unit6topic",
+                "./data/car-events.json",
+                "rc1a-aq7gpeieu6u2ovaa.mdb.yandexcloud.net:9091",
+                "http://rc1a-aq7gpeieu6u2ovaa.mdb.yandexcloud.net:8081"
+            ]
+        },
+        {
+            "type": "java",
+            "name": "SSLConsumerApp",
+            "request": "launch",
+            "mainClass": "ru.zsv.kafka.unit6.SSLConsumerApp",
+            "projectName": "Unit-6_5fa133dc",
+            "args": [
+                "unit6nifi",
+                "rc1a-aq7gpeieu6u2ovaa.mdb.yandexcloud.net:9091"
+            ]
+        },
+        {
+            "type": "java",
+            "name": "SSLProducerApp",
+            "request": "launch",
+            "mainClass": "ru.zsv.kafka.unit6.SSLProducerApp",
+            "projectName": "Unit-6_5fa133dc",
+            "args": [
+                "unit6topic",
+                "./data/car-events.json",
+                "rc1a-aq7gpeieu6u2ovaa.mdb.yandexcloud.net:9091",
+                "http://rc1a-aq7gpeieu6u2ovaa.mdb.yandexcloud.net:8081"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,89 @@
+[
+  {
+    "event_id": "7d1b6d2c-1a4e-4f7f-9d5b-3a9d7c2f1b01",
+    "event_type": "car_produced",
+    "event_time": "2026-06-24T12:00:00Z",
+    "car": {
+      "vin": "XW8ZZZ12345678901",
+      "make": "Toyota",
+      "model": "Camry",
+      "year": 2024,
+      "color": "white",
+      "body_type": "sedan",
+      "fuel_type": "gasoline",
+      "mileage_km": 0
+    }
+  },
+  {
+    "event_id": "9b8f3c1a-2d44-4a70-8f2f-7d6f0a0e6a22",
+    "event_type": "car_saled",
+    "event_time": "2026-06-24T12:15:00Z",
+    "car": {
+      "vin": "JH4TB2H26CC000001",
+      "make": "Honda",
+      "model": "Civic",
+      "year": 2021,
+      "color": "black",
+      "body_type": "hatchback",
+      "fuel_type": "diesel",
+      "mileage_km": 32500
+    },
+    "owner": {
+      "owner_id": "owner-1001",
+      "full_name": "Иван Петров"
+    }
+  },
+  {
+    "event_id": "3c4e5f6a-7b8c-4d9e-8f10-1234567890ab",
+    "event_type": "car_rented",
+    "event_time": "2026-06-24T12:30:00Z",
+    "car": {
+      "vin": "WVWZZZ1JZXW000002",
+      "make": "Volkswagen",
+      "model": "Passat",
+      "year": 2020,
+      "color": "silver",
+      "body_type": "wagon",
+      "fuel_type": "hybrid",
+      "mileage_km": 58700
+    },
+    "owner": {
+      "owner_id": "owner-2002",
+      "full_name": "Мария Смирнова"
+    }
+  },
+  {
+    "event_id": "a1b2c3d4-e5f6-4789-9abc-def012345678",
+    "event_type": "car_returned",
+    "event_time": "2026-06-24T12:45:00Z",
+    "car": {
+      "vin": "1HGCM82633A004352",
+      "make": "Hyundai",
+      "model": "Solaris",
+      "year": 2022,
+      "color": "blue",
+      "body_type": "sedan",
+      "fuel_type": "electric",
+      "mileage_km": 14800
+    },
+    "owner": {
+      "owner_id": "owner-3003",
+      "full_name": "Алексей Иванов"
+    }
+  },
+  {
+    "event_id": "f0e1d2c3-b4a5-4f67-8a90-112233445566",
+    "event_type": "car_produced",
+    "event_time": "2026-06-24T13:00:00Z",
+    "car": {
+      "vin": "SALWA2KF0GA000003",
+      "make": "Land Rover",
+      "model": "Discovery",
+      "year": 2025,
+      "color": "green",
+      "body_type": "suv",
+      "fuel_type": "lpg",
+      "mileage_km": 0
+    }
+  }
+]

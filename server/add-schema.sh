@@ -1,0 +1,1 @@
+curl -X POST ${REGISTRY_URL}/subjects/unit6topic-value/versions -H "Content-Type: application/vnd.schemaregistry.v1+json" -u "schema-admin:unit6pass" --data @car-event-schema.json
